@@ -1,0 +1,10 @@
+{
+  "check_id": "check-1",
+  "job_id": "software-intern",
+  "sequence": 1,
+  "experience": "6–18 months",
+  "observations": [
+    {"source": "Official hiring board", "signal": "open", "evidence": "The exact posting is listed."},
+    {"source": "Employer careers page", "signal": "closed", "evidence": "Applications for this posting have closed."}
+  ]
+}
