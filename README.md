@@ -17,4 +17,4 @@ The eight pytest cases match the examples in Q4 of the design.
 
 ## AI tools used
 
- OpenAI Codex for drafting, and Claude for planning and draft review. 
+ OpenAI Codex for drafting and planning  
