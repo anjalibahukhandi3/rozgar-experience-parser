@@ -10,11 +10,16 @@ Use Python 3.10 or later. From this folder, run:
 
 ```sh
 python -m pip install pytest
-python -m pytest -q
+python -m pytest -q test_parse_experience.py
 ```
 
 The eight pytest cases match the examples in Q4 of the design.
 
+See [WORKFLOW.md](WORKFLOW.md) for the optional LangGraph demo and full test suite.
+
 ## AI tools used
 
- OpenAI Codex for drafting and planning  
+I used OpenAI Codex for drafting and testing, and Claude for planning, prompt
+writing and draft review. Codex also checked official sources. I checked the
+numbers, reviewed the draft and provided edits. The watcher's proposed LLM
+was never run.
